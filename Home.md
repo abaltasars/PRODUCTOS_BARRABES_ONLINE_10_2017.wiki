@@ -14,6 +14,9 @@ The repository contains the following files:
 - M2.851_20171_Práctica1_ABALTASARS.pdf : Contains the answers to the educational work
 - productos.csv: data extracted after executing the script
 - /python code/webScrappingBarrabes.py: python code to proceed with the web scraping task in URL: www.barrabes.com
+- dataset_PRODUCTOS_BARRABES_ONLINE_10_2017.jpeg : descriptive image of the dataset: man against an ice mountain (it's myself at Skaftafell National park in Iceland)
+
+
 
 
 
